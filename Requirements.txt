@@ -1,0 +1,16 @@
+# Bank Marketing Subscription Prediction: A Feature Selection Study
+## Requirements
+
+### Data Manipulation
+pandas>=2.0.0
+numpy>=1.24.0
+
+### Machine Learning & Preprocessing
+scikit-learn>=1.3.0
+
+### Feature Selection (Wrapper Methods)
+mlxtend>=0.22.0
+
+### Visualization (Optional but recommended for GitHub)
+matplotlib>=3.7.0
+seaborn>=0.12.0
